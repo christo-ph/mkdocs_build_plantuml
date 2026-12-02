@@ -5,7 +5,6 @@ from pathlib import Path
 import httplib2
 import re
 import shutil
-import six
 import string
 import zlib
 import logging
@@ -17,17 +16,11 @@ from subprocess import call
 
 log = logging.getLogger(f"mkdocs.plugins.{__name__}")
 
-if six.PY2:
-    from string import maketrans
-else:
-    maketrans = bytes.maketrans
-
-
 plantuml_alphabet = (
     string.digits + string.ascii_uppercase + string.ascii_lowercase + "-_"
 )
 base64_alphabet = string.ascii_uppercase + string.ascii_lowercase + string.digits + "+/"
-b64_to_plantuml = maketrans(
+b64_to_plantuml = bytes.maketrans(
     base64_alphabet.encode("utf-8"), plantuml_alphabet.encode("utf-8")
 )
 
