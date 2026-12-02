@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.1] - 2026-12-02
+
+### Fixed
+
+- Remove the unused `six` import, which caused `ModuleNotFoundError: No module named 'six'` on fresh installs since python-dateutil 4.0 no longer pulls it in (#48)
+
 ## [2.1.0] - 2026-02-24
 
 ### Fixed
@@ -126,6 +132,7 @@ This release updates the example project to MkDocs Material 9.x, which requires 
 
 - Dark mode / theme support for server rendering
 
+[2.1.1]: https://github.com/christo-ph/mkdocs_build_plantuml/releases/tag/2.1.1
 [2.1.0]: https://github.com/christo-ph/mkdocs_build_plantuml/releases/tag/2.1.0
 [2.0.0]: https://github.com/christo-ph/mkdocs_build_plantuml/releases/tag/2.0.0
 [1.11.0]: https://github.com/christo-ph/mkdocs_build_plantuml/releases/tag/1.11.0
