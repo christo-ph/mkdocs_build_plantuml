@@ -97,3 +97,7 @@ ENV/
 
 # OS
 .DS_Store
+
+# ProperDocs compatibility site (generated in CI)
+tests/properdocs_site/docs/diagrams/out/
+tests/properdocs_site/site/

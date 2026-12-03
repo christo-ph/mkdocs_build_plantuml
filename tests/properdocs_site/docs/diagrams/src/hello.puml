@@ -1,0 +1,3 @@
+@startuml hello
+Alice -> Bob: hello
+@enduml

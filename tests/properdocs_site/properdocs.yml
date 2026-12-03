@@ -1,0 +1,10 @@
+# Minimal site used by CI to check that the plugin runs under ProperDocs.
+site_name: ProperDocs compatibility check
+plugins:
+  - build_plantuml:
+      render: "local"
+      bin_path: "/usr/bin/plantuml"
+      output_format: "svg"
+      diagram_root: "docs/diagrams"
+      output_folder: "out"
+      input_folder: "src"
