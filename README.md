@@ -47,6 +47,17 @@ On macOS you can install plantuml with homebrew which puts a plantuml executable
 pip3 install mkdocs-build-plantuml-plugin
 ```
 
+### Supported site generators
+
+| Generator | Supported |
+|-----------|-----------|
+| [MkDocs](https://www.mkdocs.org) 1.x | Yes |
+| [ProperDocs](https://github.com/ProperDocs/properdocs) (fork of MkDocs 1.x) | Yes, tested in CI |
+| MkDocs 2.0 | No, MkDocs 2.0 has no plugin system |
+| [Zensical](https://zensical.org) | Not yet, Zensical does not run MkDocs plugins |
+
+With ProperDocs, use the same plugin settings in `properdocs.yml`.
+
 ## Usage
 
 ### Plugin Settings

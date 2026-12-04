@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- Limit `mkdocs` to `<2`: MkDocs 2.0 has no plugin system, so the plugin cannot run there
+
+### Added
+
+- Document supported site generators (MkDocs 1.x, ProperDocs) in the README
+- CI job that builds a site with ProperDocs to check the plugin keeps working there
+
 ## [2.1.1] - 2026-12-02
 
 ### Fixed
